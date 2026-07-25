@@ -1,6 +1,7 @@
 <?php
 require __DIR__ . '/auth.php';
 require_login();
+require __DIR__ . '/lib/chart_image.php';
 require __DIR__ . '/lib/pdf_report.php';
 
 $pdo = get_db();
